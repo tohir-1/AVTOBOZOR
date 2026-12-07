@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AVTOBOZOR — O'zbekistondagi eng zamonaviy avtomobil savdo platformasi." />
+  <title>AVTOBOZOR — O'zingizga mos avtomobilni toping</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo"><span class="logo__icon"><i data-lucide="car-front"></i></span><span class="logo__text">AVTO<span class="logo__accent">BOZOR</span></span></a>
+      <nav class="nav" id="nav" aria-label="Asosiy navigatsiya">
+        <a href="index.html" class="nav__link nav__link--active">Bosh sahifa</a>
+        <a href="cars.html" class="nav__link">Avtomobillar</a>
+        <a href="about.html" class="nav__link">Biz haqimizda</a>
+        <a href="favorites.html" class="nav__link nav__link--fav"><i data-lucide="heart"></i> Saqlanganlar <span class="fav-count" id="favCount">0</span></a>
+        <a href="contact.html" class="nav__link">Aloqa</a>
+      </nav>
+      <div class="header__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Mavzuni almashtirish"><i data-lucide="moon"></i></button>
+        <a href="add-car.html" class="btn btn--primary btn--sm header__cta"><i data-lucide="plus-circle"></i> E'lon berish</a>
+        <button class="hamburger" id="hamburger" aria-label="Menyu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__overlay" aria-hidden="true"></div>
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <span class="hero__badge"><i data-lucide="sparkles"></i> O'zbekistondagi №1 avtomobil bozori</span>
+        <h1 class="hero__title">O'zingizga mos <span class="gradient-text">avtomobilni toping!</span></h1>
+        <p class="hero__desc">Yuzlab avtomobillar orasidan o'zingizga mosini tanlang. Qidiruvni boshlang va orzuingizdagi avtomobilni toping.</p>
+        <div class="hero__actions">
+          <a href="cars.html" class="btn btn--primary btn--lg"><i data-lucide="car"></i> Avtomobillarni ko'rish</a>
+          <a href="add-car.html" class="btn btn--ghost btn--lg"><i data-lucide="plus-circle"></i> E'lon joylashtirish</a>
+        </div>
+        <div class="hero__stats">
+          <div class="hero__stat"><strong data-count="1200">0</strong><span>Avtomobillar</span></div>
+          <div class="hero__stat"><strong data-count="850">0</strong><span>Xaridorlar</span></div>
+          <div class="hero__stat"><strong data-count="14">0</strong><span>Hududlar</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="search-section" id="search">
+    <div class="container">
+      <form class="search-panel" id="searchForm" novalidate>
+        <div class="search-panel__head">
+          <h2 class="search-panel__title"><i data-lucide="search"></i> Avtomobil qidirish</h2>
+          <p class="search-panel__desc">Kerakli parametrlarni tanlang va qidiruvni boshlang</p>
+        </div>
+        <div class="search-panel__grid">
+          <div class="field">
+            <label class="field__label" for="searchBrand">Marka</label>
+            <select class="field__input" id="searchBrand" name="brand">
+              <option value="">Barcha markalar</option>
+              <option value="Chevrolet">Chevrolet</option>
+              <option value="BMW">BMW</option>
+              <option value="Mercedes-Benz">Mercedes-Benz</option>
+              <option value="Kia">Kia</option>
+              <option value="Hyundai">Hyundai</option>
+              <option value="Toyota">Toyota</option>
+              <option value="BYD">BYD</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="field__label" for="searchModel">Model</label>
+            <input class="field__input" type="text" id="searchModel" name="model" placeholder="Masalan: Cobalt" />
+          </div>
+          <div class="field">
+            <label class="field__label" for="searchMinPrice">Minimal narx</label>
+            <input class="field__input" type="number" id="searchMinPrice" name="minPrice" min="0" placeholder="0" />
+          </div>
+          <div class="field">
+            <label class="field__label" for="searchMaxPrice">Maksimal narx</label>
+            <input class="field__input" type="number" id="searchMaxPrice" name="maxPrice" min="0" placeholder="500 000 000" />
+          </div>
+          <div class="field">
+            <label class="field__label" for="searchYear">Ishlab chiqarilgan yil</label>
+            <select class="field__input" id="searchYear" name="year">
+              <option value="">Barcha yillar</option>
+              <option value="2024">2024</option><option value="2023">2023</option>
+              <option value="2022">2022</option><option value="2021">2021</option>
+              <option value="2020">2020</option><option value="2019">2019</option>
+              <option value="2018">2018</option>
+            </select>
+          </div>
+          <div class="field field--action">
+            <button type="submit" class="btn btn--primary btn--block"><i data-lucide="search"></i> Qidirish</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="brands section" id="brands">
+    <div class="container">
+      <div class="section__head">
+        <div><h2 class="section__title">Mashhur brendlar</h2><p class="section__desc">Eng ko'p qidirilgan avtomobil markalari</p></div>
+        <a href="cars.html" class="btn btn--ghost btn--sm">Barchasi <i data-lucide="arrow-right"></i></a>
+      </div>
+      <div class="brands__grid">
+        <a href="cars.html?brand=Chevrolet" class="brand-card"><div class="brand-card__icon"><i data-lucide="car"></i></div><span class="brand-card__name">Chevrolet</span></a>
+        <a href="cars.html?brand=BMW" class="brand-card"><div class="brand-card__icon"><i data-lucide="car"></i></div><span class="brand-card__name">BMW</span></a>
+        <a href="cars.html?brand=Mercedes-Benz" class="brand-card"><div class="brand-card__icon"><i data-lucide="car"></i></div><span class="brand-card__name">Mercedes-Benz</span></a>
+        <a href="cars.html?brand=Kia" class="brand-card"><div class="brand-card__icon"><i data-lucide="car"></i></div><span class="brand-card__name">Kia</span></a>
+        <a href="cars.html?brand=Hyundai" class="brand-card"><div class="brand-card__icon"><i data-lucide="car"></i></div><span class="brand-card__name">Hyundai</span></a>
+        <a href="cars.html?brand=Toyota" class="brand-card"><div class="brand-card__icon"><i data-lucide="car"></i></div><span class="brand-card__name">Toyota</span></a>
+        <a href="cars.html?brand=BYD" class="brand-card"><div class="brand-card__icon"><i data-lucide="car"></i></div><span class="brand-card__name">BYD</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="featured section" id="featured">
+    <div class="container">
+      <div class="section__head">
+        <div><h2 class="section__title">Tavsiya etilgan avtomobillar</h2><p class="section__desc">Siz uchun tanlab qo'yilgan eng yaxshi takliflar</p></div>
+        <a href="cars.html" class="btn btn--ghost btn--sm">Barchasini ko'rish <i data-lucide="arrow-right"></i></a>
+      </div>
+      <div class="cars-grid" id="featuredGrid" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="why section" id="why">
+    <div class="container">
+      <div class="section__head section__head--center">
+        <div><h2 class="section__title">Nega aynan AVTOBOZOR?</h2><p class="section__desc">Platformamizning asosiy afzalliklari</p></div>
+      </div>
+      <div class="why__grid">
+        <article class="why-card"><div class="why-card__icon"><i data-lucide="search-check"></i></div><h3 class="why-card__title">Oson qidiruv</h3><p class="why-card__desc">Marka, model, narx va yil bo'yicha bir necha soniyada kerakli avtomobilni toping.</p></article>
+        <article class="why-card"><div class="why-card__icon"><i data-lucide="car"></i></div><h3 class="why-card__title">Keng tanlov</h3><p class="why-card__desc">Yuzlab avtomobillar — yangi va ishlatilgan, har xil narx va hududlarda.</p></article>
+        <article class="why-card"><div class="why-card__icon"><i data-lucide="smartphone"></i></div><h3 class="why-card__title">Qulay foydalanish</h3><p class="why-card__desc">Zamonaviy interfeys — telefonda ham, kompyuterda ham bir xil qulay.</p></article>
+        <article class="why-card"><div class="why-card__icon"><i data-lucide="phone-call"></i></div><h3 class="why-card__title">Tezkor aloqa</h3><p class="why-card__desc">Sotuvchi bilan to'g'ridan-to'g'ri telefon orqali bog'laning — vositachisiz.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta section">
+    <div class="container">
+      <div class="cta__box">
+        <div class="cta__content">
+          <h2 class="cta__title">Avtomobilingizni sotmoqchimisiz?</h2>
+          <p class="cta__desc">E'lonni bir necha daqiqada joylashtiring va minglab xaridorlarga yetib boring.</p>
+          <a href="add-car.html" class="btn btn--primary btn--lg"><i data-lucide="plus-circle"></i> E'lon berish</a>
+        </div>
+        <div class="cta__decor" aria-hidden="true"><i data-lucide="car-front"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col footer__col--brand">
+        <a href="index.html" class="logo"><span class="logo__icon"><i data-lucide="car-front"></i></span><span class="logo__text">AVTO<span class="logo__accent">BOZOR</span></span></a>
+        <p class="footer__desc">O'zbekistondagi zamonaviy avtomobil savdo platformasi. Sotib oling, soting va o'zingizga mos avtomobilni toping.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Telegram"><i data-lucide="send"></i></a>
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+          <a href="#" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__title">Sahifalar</h4>
+        <ul class="footer__links">
+          <li><a href="index.html">Bosh sahifa</a></li>
+          <li><a href="cars.html">Avtomobillar</a></li>
+          <li><a href="add-car.html">E'lon berish</a></li>
+          <li><a href="favorites.html">Saqlanganlar</a></li>
+          <li><a href="about.html">Biz haqimizda</a></li>
+          <li><a href="contact.html">Aloqa</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__title">Aloqa</h4>
+        <ul class="footer__links footer__links--contact">
+          <li><i data-lucide="phone"></i> +998 90 123 45 67</li>
+          <li><i data-lucide="mail"></i> info@avtobozor.uz</li>
+          <li><i data-lucide="map-pin"></i> Toshkent, O'zbekiston</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; <span id="year"></span> AVTOBOZOR. Barcha huquqlar himoyalangan.</p>
+        <p class="footer__note">Demo loyiha — ma'lumotlar faqat shu brauzerda saqlanadi.</p>
+      </div>
+    </div>
+  </footer>
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+  <script src="js/data.js"></script>
+  <script src="js/favorites.js"></script>
+  <script src="js/cars.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

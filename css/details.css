@@ -1,0 +1,414 @@
+/* ============================================================
+   AVTOBOZOR — DETAILS.CSS
+   car-details.html uchun to'liq stillar
+   ============================================================ */
+
+/* ============================================================
+   1. SECTION WRAPPER
+   ============================================================ */
+.details-section {
+  padding: 28px 0 80px;
+}
+
+/* ============================================================
+   2. BREADCRUMB
+   ============================================================ */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  font-size: 0.86rem;
+  color: var(--text-2);
+  margin-bottom: 24px;
+}
+
+.breadcrumb a {
+  color: var(--text-2);
+  transition: color var(--t);
+}
+
+.breadcrumb a:hover {
+  color: var(--primary);
+}
+
+.breadcrumb i,
+.breadcrumb svg {
+  width: 14px;
+  height: 14px;
+  color: var(--text-3);
+}
+
+.breadcrumb span {
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* ============================================================
+   3. DETAILS LAYOUT
+   ============================================================ */
+.details {
+  animation: fadeInUp 500ms ease both;
+}
+
+.details__layout {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 32px;
+  margin-bottom: 40px;
+  align-items: start;
+}
+
+/* ============================================================
+   4. GALEREYA
+   ============================================================ */
+.details__gallery {
+  position: sticky;
+  top: calc(var(--header-h) + 20px);
+}
+
+.details__main-img {
+  position: relative;
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+}
+
+.details__main-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 700ms ease;
+}
+
+.details__main-img:hover img {
+  transform: scale(1.03);
+}
+
+.fav-btn--lg {
+  width: 46px;
+  height: 46px;
+  top: 16px;
+  right: 16px;
+}
+
+.fav-btn--lg i,
+.fav-btn--lg svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Thumbnails */
+.details__thumbs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.details__thumb {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  border-radius: var(--r-md);
+  overflow: hidden;
+  border: 2px solid transparent;
+  cursor: pointer;
+  background: var(--bg-alt);
+  transition: border-color var(--t), transform var(--t);
+}
+
+.details__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.details__thumb:hover {
+  transform: translateY(-2px);
+}
+
+.details__thumb.is-active {
+  border-color: var(--primary);
+}
+
+/* ============================================================
+   5. INFO PANEL
+   ============================================================ */
+.details__info {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.details__badge {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  padding: 5px 12px;
+  border-radius: var(--r-full);
+  background: var(--primary-soft);
+  color: var(--primary);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.details__title {
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.details__price {
+  font-size: clamp(1.4rem, 3vw, 1.9rem);
+  font-weight: 800;
+  background: var(--grad-primary);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ============================================================
+   6. SPECS GRID
+   ============================================================ */
+.details__specs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  padding: 18px;
+  border-radius: var(--r-lg);
+  background: var(--card);
+  border: 1px solid var(--border);
+}
+
+.spec {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 12px;
+  border-radius: var(--r-md);
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+}
+
+.spec__label {
+  font-size: 0.76rem;
+  color: var(--text-2);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  font-weight: 600;
+}
+
+.spec__value {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+/* ============================================================
+   7. SELLER
+   ============================================================ */
+.seller {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  border-radius: var(--r-lg);
+  background: var(--card);
+  border: 1px solid var(--border);
+}
+
+.seller__avatar {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: var(--r-full);
+  background: var(--grad-primary);
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.seller__avatar i,
+.seller__avatar svg {
+  width: 24px;
+  height: 24px;
+}
+
+.seller__info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.seller__label {
+  font-size: 0.76rem;
+  color: var(--text-2);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  font-weight: 600;
+}
+
+.seller__name {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.seller__phone {
+  font-size: 0.88rem;
+  color: var(--text-2);
+}
+
+/* ============================================================
+   8. TAVSIF (description)
+   ============================================================ */
+.details__desc {
+  padding: 26px;
+  border-radius: var(--r-lg);
+  background: var(--card);
+  border: 1px solid var(--border);
+  margin-bottom: 40px;
+}
+
+.details__section-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.2rem;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.details__section-title i,
+.details__section-title svg {
+  width: 20px;
+  height: 20px;
+  color: var(--primary);
+}
+
+.details__desc p {
+  color: var(--text-2);
+  line-height: 1.7;
+  white-space: pre-line;
+}
+
+/* ============================================================
+   9. O'XSHASH AVTOMOBILLAR
+   ============================================================ */
+.details__similar {
+  margin-top: 20px;
+}
+
+.details__similar .cars-grid {
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 20px;
+}
+
+/* ============================================================
+   10. XATO HOLATI (invalid ID)
+   ============================================================ */
+.details-error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 80px 24px;
+  background: var(--card);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--r-xl);
+}
+
+.details-error__icon {
+  display: grid;
+  place-items: center;
+  width: 88px;
+  height: 88px;
+  border-radius: var(--r-full);
+  background: rgba(239, 68, 68, 0.12);
+  color: var(--danger);
+  margin-bottom: 22px;
+}
+
+.details-error__icon i,
+.details-error__icon svg {
+  width: 40px;
+  height: 40px;
+}
+
+.details-error__title {
+  font-size: 1.4rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.details-error__desc {
+  color: var(--text-2);
+  max-width: 440px;
+  margin-bottom: 24px;
+}
+
+/* ============================================================
+   11. DETAILS RESPONSIVE
+   ============================================================ */
+@media (max-width: 1024px) {
+  .details__layout {
+    grid-template-columns: 1fr;
+  }
+
+  .details__gallery {
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  .details__specs {
+    grid-template-columns: 1fr;
+  }
+
+  .details__thumbs {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .seller {
+    flex-wrap: wrap;
+  }
+
+  .seller .btn {
+    width: 100%;
+    margin-top: 6px;
+  }
+
+  .details__similar .cars-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .details__main-img {
+    aspect-ratio: 4 / 3;
+  }
+
+  .details__thumbs {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .details__title {
+    font-size: 1.35rem;
+  }
+
+  .details__price {
+    font-size: 1.3rem;
+  }
+
+  .details__desc {
+    padding: 18px;
+  }
+
+  .details__similar .cars-grid {
+    grid-template-columns: 1fr;
+  }
+}

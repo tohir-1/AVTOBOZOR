@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AVTOBOZOR haqida — platforma, maqsad, afzalliklar va aloqa." />
+  <title>Biz haqimizda — AVTOBOZOR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/form.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo"><span class="logo__icon"><i data-lucide="car-front"></i></span><span class="logo__text">AVTO<span class="logo__accent">BOZOR</span></span></a>
+      <nav class="nav" id="nav">
+        <a href="index.html" class="nav__link">Bosh sahifa</a>
+        <a href="cars.html" class="nav__link">Avtomobillar</a>
+        <a href="about.html" class="nav__link nav__link--active">Biz haqimizda</a>
+        <a href="favorites.html" class="nav__link nav__link--fav"><i data-lucide="heart"></i> Saqlanganlar <span class="fav-count" id="favCount">0</span></a>
+        <a href="contact.html" class="nav__link">Aloqa</a>
+      </nav>
+      <div class="header__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Mavzuni almashtirish"><i data-lucide="moon"></i></button>
+        <a href="add-car.html" class="btn btn--primary btn--sm header__cta"><i data-lucide="plus-circle"></i> E'lon berish</a>
+        <button class="hamburger" id="hamburger" aria-label="Menyu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-head">
+    <div class="container">
+      <h1 class="page-head__title">Biz haqimizda</h1>
+      <p class="page-head__desc">AVTOBOZOR — O'zbekistondagi zamonaviy avtomobil savdo platformasi</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container about-intro">
+      <div class="about-intro__text">
+        <h2 class="section__title">Platforma haqida</h2>
+        <p>AVTOBOZOR — bu avtomobil sotib olish va sotish uchun yaratilgan zamonaviy onlayn platforma. Foydalanuvchilar avtomobillarni qulay qidirish, filtrlash va solishtirish imkoniyatiga ega.</p>
+        <p>Bizning maqsadimiz — xaridor va sotuvchi o'rtasidagi vositachilikni yo'qotib, jarayonni tez, qulay va ishonchli qilish. Har bir e'lon tekshiriladi va tushunarli formatda taqdim etiladi.</p>
+      </div>
+      <div class="about-intro__stats">
+        <div class="about-stat"><strong data-count="1200">0</strong><span>Avtomobillar</span></div>
+        <div class="about-stat"><strong data-count="850">0</strong><span>Xaridorlar</span></div>
+        <div class="about-stat"><strong data-count="14">0</strong><span>Hududlar</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section__head section__head--center">
+        <div>
+          <h2 class="section__title">Bizning maqsadimiz</h2>
+          <p class="section__desc">Avtomobil savdosini har bir inson uchun oson va shaffof qilish</p>
+        </div>
+      </div>
+      <div class="why__grid">
+        <article class="why-card"><div class="why-card__icon"><i data-lucide="shield-check"></i></div><h3 class="why-card__title">Ishonchlilik</h3><p class="why-card__desc">Har bir e'lon aniq va to'g'ri ma'lumotlar bilan taqdim etiladi.</p></article>
+        <article class="why-card"><div class="why-card__icon"><i data-lucide="zap"></i></div><h3 class="why-card__title">Tezkorlik</h3><p class="why-card__desc">Qidiruv va e'lon joylashtirish bir necha soniya ichida amalga oshiriladi.</p></article>
+        <article class="why-card"><div class="why-card__icon"><i data-lucide="handshake"></i></div><h3 class="why-card__title">Shaffoflik</h3><p class="why-card__desc">Sotuvchi bilan to'g'ridan-to'g'ri aloqa — vositachilarsiz.</p></article>
+        <article class="why-card"><div class="why-card__icon"><i data-lucide="users"></i></div><h3 class="why-card__title">Hamjamiyat</h3><p class="why-card__desc">Minglab foydalanuvchilar bilan bir platformada savdo qiling.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section__head section__head--center">
+        <div>
+          <h2 class="section__title">Qanday ishlaydi?</h2>
+          <p class="section__desc">3 oddiy qadamda avtomobil sotib oling yoki soting</p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step"><span class="step__num">1</span><h3 class="step__title">Ro'yxatdan o'tish shart emas</h3><p class="step__desc">Platformadan foydalanish uchun hech qanday ro'yxatdan o'tish talab qilinmaydi.</p></div>
+        <div class="step"><span class="step__num">2</span><h3 class="step__title">Qidiring yoki e'lon bering</h3><p class="step__desc">Filtrlardan foydalanib avtomobil toping yoki o'z e'loningizni joylashtiring.</p></div>
+        <div class="step"><span class="step__num">3</span><h3 class="step__title">Bog'laning</h3><p class="step__desc">Sotuvchi bilan telefon orqali bog'lanib, shartlarni kelishib oling.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section__head section__head--center">
+        <div>
+          <h2 class="section__title">Ko'p so'raladigan savollar</h2>
+          <p class="section__desc">Eng ko'p beriladigan savollarga javoblar</p>
+        </div>
+      </div>
+      <div class="faq" id="faq">
+        <details class="faq__item">
+          <summary class="faq__q">Platformadan foydalanish pullikmi?<i data-lucide="chevron-down"></i></summary>
+          <p class="faq__a">Yo'q. AVTOBOZOR'dan foydalanish, avtomobillarni ko'rish va e'lon joylashtirish mutlaqo bepul.</p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">E'lonim qancha vaqt saqlanadi?<i data-lucide="chevron-down"></i></summary>
+          <p class="faq__a">Demo versiyada e'lonlar faqat sizning brauzeringizda (localStorage) saqlanadi va boshqa foydalanuvchilarga ko'rinmaydi.</p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">Sotuvchi bilan qanday bog'lanaman?<i data-lucide="chevron-down"></i></summary>
+          <p class="faq__a">Har bir avtomobil sahifasida sotuvchining telefon raqami ko'rsatilgan. "Qo'ng'iroq" tugmasi orqali to'g'ridan-to'g'ri qo'ng'iroq qilishingiz mumkin.</p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">Bir nechta rasm yuklash mumkinmi?<i data-lucide="chevron-down"></i></summary>
+          <p class="faq__a">Ha. E'lon joylashtirishda bir nechta rasm yuklashingiz mumkin. Har bir rasm 2MB dan oshmasligi kerak.</p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">Ma'lumotlarim xavfsizmi?<i data-lucide="chevron-down"></i></summary>
+          <p class="faq__a">Demo versiyada barcha ma'lumotlar faqat sizning brauzeringizda saqlanadi. Haqiqiy platformada ma'lumotlar serverda xavfsiz saqlanadi.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col footer__col--brand">
+        <a href="index.html" class="logo"><span class="logo__icon"><i data-lucide="car-front"></i></span><span class="logo__text">AVTO<span class="logo__accent">BOZOR</span></span></a>
+        <p class="footer__desc">O'zbekistondagi zamonaviy avtomobil savdo platformasi.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Telegram"><i data-lucide="send"></i></a>
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+          <a href="#" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__title">Sahifalar</h4>
+        <ul class="footer__links">
+          <li><a href="index.html">Bosh sahifa</a></li>
+          <li><a href="cars.html">Avtomobillar</a></li>
+          <li><a href="add-car.html">E'lon berish</a></li>
+          <li><a href="favorites.html">Saqlanganlar</a></li>
+          <li><a href="about.html">Biz haqimizda</a></li>
+          <li><a href="contact.html">Aloqa</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__title">Aloqa</h4>
+        <ul class="footer__links footer__links--contact">
+          <li><i data-lucide="phone"></i> +998 90 123 45 67</li>
+          <li><i data-lucide="mail"></i> info@avtobozor.uz</li>
+          <li><i data-lucide="map-pin"></i> Toshkent, O'zbekiston</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; <span id="year"></span> AVTOBOZOR. Barcha huquqlar himoyalangan.</p>
+        <p class="footer__note">Demo loyiha — ma'lumotlar faqat shu brauzerda saqlanadi.</p>
+      </div>
+    </div>
+  </footer>
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+  <script src="js/data.js"></script>
+  <script src="js/favorites.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

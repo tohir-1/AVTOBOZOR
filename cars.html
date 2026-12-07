@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AVTOBOZOR — avtomobillar katalogi." />
+  <title>Avtomobillar — AVTOBOZOR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/cars.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo"><span class="logo__icon"><i data-lucide="car-front"></i></span><span class="logo__text">AVTO<span class="logo__accent">BOZOR</span></span></a>
+      <nav class="nav" id="nav">
+        <a href="index.html" class="nav__link">Bosh sahifa</a>
+        <a href="cars.html" class="nav__link nav__link--active">Avtomobillar</a>
+        <a href="about.html" class="nav__link">Biz haqimizda</a>
+        <a href="favorites.html" class="nav__link nav__link--fav"><i data-lucide="heart"></i> Saqlanganlar <span class="fav-count" id="favCount">0</span></a>
+        <a href="contact.html" class="nav__link">Aloqa</a>
+      </nav>
+      <div class="header__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Mavzuni almashtirish"><i data-lucide="moon"></i></button>
+        <a href="add-car.html" class="btn btn--primary btn--sm header__cta"><i data-lucide="plus-circle"></i> E'lon berish</a>
+        <button class="hamburger" id="hamburger" aria-label="Menyu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-head">
+    <div class="container">
+      <h1 class="page-head__title">Avtomobillar katalogi</h1>
+      <p class="page-head__desc">Barcha mavjud avtomobillarni ko'ring va o'zingizga mosini tanlang</p>
+    </div>
+  </section>
+
+  <section class="catalog">
+    <div class="container catalog__layout">
+      <aside class="filter-panel" id="filterPanel">
+        <div class="filter-panel__head">
+          <h2 class="filter-panel__title"><i data-lucide="sliders-horizontal"></i> Filter</h2>
+          <button class="filter-panel__clear" id="clearFilters"><i data-lucide="x"></i> Tozalash</button>
+        </div>
+        <form class="filter-form" id="filterForm">
+          <div class="field">
+            <label class="field__label" for="filterBrand">Marka</label>
+            <select class="field__input" id="filterBrand" name="brand">
+              <option value="">Barchasi</option>
+              <option value="Chevrolet">Chevrolet</option><option value="BMW">BMW</option>
+              <option value="Mercedes-Benz">Mercedes-Benz</option><option value="Kia">Kia</option>
+              <option value="Hyundai">Hyundai</option><option value="Toyota">Toyota</option><option value="BYD">BYD</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="field__label" for="filterModel">Model</label>
+            <input class="field__input" type="text" id="filterModel" name="model" placeholder="Masalan: Cobalt" />
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label class="field__label" for="filterMinPrice">Min narx</label>
+              <input class="field__input" type="number" id="filterMinPrice" name="minPrice" min="0" placeholder="0" />
+            </div>
+            <div class="field">
+              <label class="field__label" for="filterMaxPrice">Max narx</label>
+              <input class="field__input" type="number" id="filterMaxPrice" name="maxPrice" min="0" placeholder="500 mln" />
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label class="field__label" for="filterMinYear">Min yil</label>
+              <input class="field__input" type="number" id="filterMinYear" name="minYear" min="1980" max="2025" placeholder="2010" />
+            </div>
+            <div class="field">
+              <label class="field__label" for="filterMaxYear">Max yil</label>
+              <input class="field__input" type="number" id="filterMaxYear" name="maxYear" min="1980" max="2025" placeholder="2024" />
+            </div>
+          </div>
+          <div class="field">
+            <label class="field__label" for="filterFuel">Yoqilg'i turi</label>
+            <select class="field__input" id="filterFuel" name="fuel">
+              <option value="">Barchasi</option>
+              <option value="Benzin">Benzin</option><option value="Dizel">Dizel</option>
+              <option value="Gaz">Gaz</option><option value="Elektro">Elektro</option><option value="Gibrid">Gibrid</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="field__label" for="filterTransmission">Uzatma</label>
+            <select class="field__input" id="filterTransmission" name="transmission">
+              <option value="">Barchasi</option>
+              <option value="Avtomat">Avtomat</option><option value="Mexanika">Mexanika</option>
+              <option value="Variator">Variator</option><option value="Robot">Robot</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="field__label" for="filterBody">Kuzov turi</label>
+            <select class="field__input" id="filterBody" name="body">
+              <option value="">Barchasi</option>
+              <option value="Sedan">Sedan</option><option value="Hatchback">Hatchback</option>
+              <option value="SUV">SUV</option><option value="Crossover">Crossover</option>
+              <option value="Minivan">Minivan</option><option value="Pickup">Pickup</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="field__label" for="filterRegion">Hudud</label>
+            <select class="field__input" id="filterRegion" name="region">
+              <option value="">Barchasi</option>
+              <option value="Toshkent">Toshkent</option><option value="Samarqand">Samarqand</option>
+              <option value="Buxoro">Buxoro</option><option value="Andijon">Andijon</option>
+              <option value="Farg'ona">Farg'ona</option><option value="Namangan">Namangan</option>
+              <option value="Nukus">Nukus</option><option value="Qarshi">Qarshi</option>
+              <option value="Urgench">Urgench</option><option value="Termiz">Termiz</option>
+            </select>
+          </div>
+        </form>
+      </aside>
+
+      <div class="catalog__content">
+        <div class="catalog__toolbar">
+          <div class="catalog__search">
+            <i data-lucide="search"></i>
+            <input type="text" id="searchInput" placeholder="Marka, model yoki tavsif bo'yicha qidirish..." />
+          </div>
+          <div class="catalog__sort">
+            <label for="sortSelect">Saralash:</label>
+            <select id="sortSelect">
+              <option value="default">Standart</option>
+              <option value="price-asc">Narx: arzon → qimmat</option>
+              <option value="price-desc">Narx: qimmat → arzon</option>
+              <option value="year-desc">Eng yangi</option>
+              <option value="year-asc">Eng eski</option>
+            </select>
+          </div>
+          <button class="btn btn--ghost btn--sm filter-toggle" id="filterToggle"><i data-lucide="sliders-horizontal"></i> Filter</button>
+        </div>
+
+        <div class="catalog__meta"><span id="resultCount">0 ta avtomobil topildi</span></div>
+        <div class="cars-grid" id="carsGrid" aria-live="polite"></div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <div class="empty-state__icon"><i data-lucide="search-x"></i></div>
+          <h3 class="empty-state__title">Hech narsa topilmadi</h3>
+          <p class="empty-state__desc">Filtrlarni o'zgartirib qayta urinib ko'ring yoki tozalang.</p>
+          <button class="btn btn--primary" id="emptyReset">Filtrlarni tozalash</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col footer__col--brand">
+        <a href="index.html" class="logo"><span class="logo__icon"><i data-lucide="car-front"></i></span><span class="logo__text">AVTO<span class="logo__accent">BOZOR</span></span></a>
+        <p class="footer__desc">O'zbekistondagi zamonaviy avtomobil savdo platformasi.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Telegram"><i data-lucide="send"></i></a>
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+          <a href="#" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__title">Sahifalar</h4>
+        <ul class="footer__links">
+          <li><a href="index.html">Bosh sahifa</a></li>
+          <li><a href="cars.html">Avtomobillar</a></li>
+          <li><a href="add-car.html">E'lon berish</a></li>
+          <li><a href="favorites.html">Saqlanganlar</a></li>
+          <li><a href="about.html">Biz haqimizda</a></li>
+          <li><a href="contact.html">Aloqa</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__title">Aloqa</h4>
+        <ul class="footer__links footer__links--contact">
+          <li><i data-lucide="phone"></i> +998 90 123 45 67</li>
+          <li><i data-lucide="mail"></i> info@avtobozor.uz</li>
+          <li><i data-lucide="map-pin"></i> Toshkent, O'zbekiston</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; <span id="year"></span> AVTOBOZOR. Barcha huquqlar himoyalangan.</p>
+        <p class="footer__note">Demo loyiha — ma'lumotlar faqat shu brauzerda saqlanadi.</p>
+      </div>
+    </div>
+  </footer>
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+  <script src="js/data.js"></script>
+  <script src="js/favorites.js"></script>
+  <script src="js/cars.js"></script>
+  <script src="js/filter.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

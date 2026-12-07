@@ -1,0 +1,235 @@
+/* ============================================================
+   AVTOBOZOR — CARS.CSS
+   Katalog sahifasi · filter panel · toolbar · empty state
+   ============================================================ */
+
+/* ============================================================
+   1. CATALOG LAYOUT
+   ============================================================ */
+.catalog {
+  padding: 32px 0 80px;
+}
+
+.catalog__layout {
+  display: grid;
+  grid-template-columns: 290px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.catalog__content {
+  min-width: 0;
+}
+
+/* ============================================================
+   2. FILTER PANEL (sidebar)
+   ============================================================ */
+.filter-panel {
+  position: sticky;
+  top: calc(var(--header-h) + 20px);
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: 22px;
+  max-height: calc(100vh - var(--header-h) - 40px);
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-strong) transparent;
+}
+
+.filter-panel::-webkit-scrollbar {
+  width: 6px;
+}
+
+.filter-panel::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: var(--r-full);
+}
+
+.filter-panel__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 18px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.filter-panel__title {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.filter-panel__title i,
+.filter-panel__title svg {
+  width: 18px;
+  height: 18px;
+  color: var(--primary);
+}
+
+.filter-panel__clear {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-2);
+  padding: 6px 10px;
+  border-radius: var(--r-full);
+  transition: color var(--t), background var(--t);
+}
+
+.filter-panel__clear:hover {
+  color: var(--danger);
+  background: rgba(239, 68, 68, 0.1);
+}
+
+.filter-panel__clear i,
+.filter-panel__clear svg {
+  width: 14px;
+  height: 14px;
+}
+
+.filter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.filter-form .field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+/* ============================================================
+   3. TOOLBAR
+   ============================================================ */
+.catalog__toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.catalog__search {
+  position: relative;
+  flex: 1;
+  min-width: 220px;
+}
+
+.catalog__search i,
+.catalog__search svg {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 17px;
+  height: 17px;
+  color: var(--text-3);
+  pointer-events: none;
+}
+
+.catalog__search input {
+  width: 100%;
+  padding: 12px 14px 12px 42px;
+  border-radius: var(--r-md);
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  font-size: 0.94rem;
+  transition: border-color var(--t), box-shadow var(--t);
+}
+
+.catalog__search input::placeholder {
+  color: var(--text-3);
+}
+
+.catalog__search input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--primary-soft);
+}
+
+.catalog__sort {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: var(--r-md);
+  background: var(--card);
+  border: 1px solid var(--border);
+  font-size: 0.88rem;
+}
+
+.catalog__sort label {
+  color: var(--text-2);
+  white-space: nowrap;
+}
+
+.catalog__sort select {
+  background: transparent;
+  border: none;
+  color: var(--text);
+  font-weight: 600;
+  font-size: 0.88rem;
+  cursor: pointer;
+  padding: 2px 4px;
+}
+
+.catalog__sort select:focus {
+  outline: none;
+}
+
+.catalog__sort option {
+  background: var(--card);
+  color: var(--text);
+}
+
+.filter-toggle {
+  display: none;
+}
+
+/* ============================================================
+   4. CATALOG META (natija soni)
+   ============================================================ */
+.catalog__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+  font-size: 0.9rem;
+  color: var(--text-2);
+}
+
+.catalog__meta #resultCount,
+.catalog__meta #favResultCount {
+  font-weight: 600;
+}
+
+/* ============================================================
+   5. FILTER — MOBIL overlay
+   ============================================================ */
+.filter-panel.is-open {
+  display: block;
+}
+
+/* ============================================================
+   6. KATALOG GRID (3 ustun)
+   ============================================================ */
+.catalog .cars-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* ============================================================
+   7. EMPTY STATE (katalog)
+   ============================================================ */
+.catalog .empty-state {
+  margin-top: 10px;
+}

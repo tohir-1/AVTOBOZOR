@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E'lon joylashtirish — AVTOBOZOR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/form.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo"><span class="logo__icon"><i data-lucide="car-front"></i></span><span class="logo__text">AVTO<span class="logo__accent">BOZOR</span></span></a>
+      <nav class="nav" id="nav">
+        <a href="index.html" class="nav__link">Bosh sahifa</a>
+        <a href="cars.html" class="nav__link">Avtomobillar</a>
+        <a href="about.html" class="nav__link">Biz haqimizda</a>
+        <a href="favorites.html" class="nav__link nav__link--fav"><i data-lucide="heart"></i> Saqlanganlar <span class="fav-count" id="favCount">0</span></a>
+        <a href="contact.html" class="nav__link">Aloqa</a>
+      </nav>
+      <div class="header__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Mavzuni almashtirish"><i data-lucide="moon"></i></button>
+        <a href="add-car.html" class="btn btn--primary btn--sm header__cta"><i data-lucide="plus-circle"></i> E'lon berish</a>
+        <button class="hamburger" id="hamburger" aria-label="Menyu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-head">
+    <div class="container">
+      <h1 class="page-head__title">Yangi e'lon joylashtirish</h1>
+      <p class="page-head__desc">Avtomobil ma'lumotlarini to'ldiring va e'loningizni joylashtiring</p>
+    </div>
+  </section>
+
+  <section class="form-section">
+    <div class="container form-section__inner">
+      <form class="car-form" id="carForm" novalidate>
+        <fieldset class="form-block">
+          <legend class="form-block__title"><i data-lucide="car"></i> Asosiy ma'lumotlar</legend>
+          <div class="form-grid">
+            <div class="field">
+              <label class="field__label" for="brand">Marka <span class="req">*</span></label>
+              <select class="field__input" id="brand" name="brand" required>
+                <option value="">Tanlang</option>
+                <option value="Chevrolet">Chevrolet</option><option value="BMW">BMW</option>
+                <option value="Mercedes-Benz">Mercedes-Benz</option><option value="Kia">Kia</option>
+                <option value="Hyundai">Hyundai</option><option value="Toyota">Toyota</option>
+                <option value="BYD">BYD</option><option value="Boshqa">Boshqa</option>
+              </select>
+              <span class="field__error" data-error-for="brand"></span>
+            </div>
+            <div class="field">
+              <label class="field__label" for="model">Model <span class="req">*</span></label>
+              <input class="field__input" type="text" id="model" name="model" placeholder="Masalan: Cobalt" required />
+              <span class="field__error" data-error-for="model"></span>
+            </div>
+            <div class="field">
+              <label class="field__label" for="year">Ishlab chiqarilgan yil <span class="req">*</span></label>
+              <input class="field__input" type="number" id="year" name="year" min="1980" max="2025" placeholder="2022" required />
+              <span class="field__error" data-error-for="year"></span>
+            </div>
+            <div class="field">
+              <label class="field__label" for="price">Narx (so'm) <span class="req">*</span></label>
+              <input class="field__input" type="number" id="price" name="price" min="1" placeholder="125000000" required />
+              <span class="field__error" data-error-for="price"></span>
+            </div>
+            <div class="field">
+              <label class="field__label" for="mileage">Yurgan masofa (km) <span class="req">*</span></label>
+              <input class="field__input" type="number" id="mileage" name="mileage" min="0" placeholder="45000" required />
+              <span class="field__error" data-error-for="mileage"></span>
+            </div>
+            <div class="field">
+              <label class="field__label" for="engine">Dvigatel hajmi <span class="req">*</span></label>
+              <input class="field__input" type="text" id="engine" name="engine" placeholder="1.5" required />
+              <span class="field__error" data-error-for="engine"></span>
+            </div>
+            <div class="field">
+              <label class="field__label" for="fuel">Yoqilg'i turi <span class="req">*</span></label>
+              <select class="field__input" id="fuel" name="fuel" required>
+                <option value="">Tanlang</option>
+                <option value="Benzin">Benzin</option><option value="Dizel">Dizel</option>
+                <option value="Gaz">Gaz</option><option value="Elektro">Elektro</option><option value="Gibrid">Gibrid</option>
+              </select>
+              <span class="field__error" data-error-for="fuel"></span>
+            </div>
+            <div class="field">
+              <label class="field__label" for="transmission">Uzatma turi <span class="req">*</span></label>
+              <select class="field__input" id="transmission" name="transmission" required>
+                <option value="">Tanlang</option>
+                <option value="Avtomat">Avtomat</option><option value="Mexanika">Mexanika</option>
+                <option value="Variator">Variator</option><option value="Robot">Robot</option>
+              </select>
+              <span class="field__error" data-error-for="transmission"></span>
+            </div>
+            <div class="field">
+              <label class="field__label" for="body">Kuzov turi <span class="req">*</span></label>
+              <select class="field__input" id="body" name="body" required>
+                <option value="">Tanlang</option>
+                <option value="Sedan">Sedan</option><option value="Hatchback">Hatchback</option>
+                <option value="SUV">SUV</option><option value="Crossover">Crossover</option>
+                <option value="Minivan">Minivan</option><option value="Pickup">Pickup</option>
+              </select>
+              <span class="field__error" data-error-for="body"></span>
+            </div>
+            <div class="field">
+              <label class="field__label" for="color">Rang <span class="req">*</span></label>
+              <input class="field__input" type="text" id="color" name="color" placeholder="Oq" required />
+              <span class="field__error" data-error-for="color"></span>
+            </div>
+            <div class="field">
+              <label class="field__label" for="region">Hudud <span class="req">*</span></label>
+              <select class="field__input" id="region" name="region" required>
+                <option value="">Tanlang</option>
+                <option value="Toshkent">Toshkent</option><option value="Samarqand">Samarqand</option>
+                <option value="Buxoro">Buxoro</option><option value="Andijon">Andijon</option>
+                <option value="Farg'ona">Farg'ona</option><option value="Namangan">Namangan</option>
+                <option value="Nukus">Nukus</option><option value="Qarshi">Qarshi</option>
+                <option value="Urgench">Urgench</option><option value="Termiz">Termiz</option>
+              </select>
+              <span class="field__error" data-error-for="region"></span>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="form-block">
+          <legend class="form-block__title"><i data-lucide="user"></i> Sotuvchi ma'lumotlari</legend>
+          <div class="form-grid">
+            <div class="field">
+              <label class="field__label" for="seller">Sotuvchi ismi <span class="req">*</span></label>
+              <input class="field__input" type="text" id="seller" name="seller" placeholder="Ali Valiyev" required />
+              <span class="field__error" data-error-for="seller"></span>
+            </div>
+            <div class="field">
+              <label class="field__label" for="phone">Telefon raqami <span class="req">*</span></label>
+              <input class="field__input" type="tel" id="phone" name="phone" placeholder="+998901234567" required />
+              <span class="field__error" data-error-for="phone"></span>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="form-block">
+          <legend class="form-block__title"><i data-lucide="file-text"></i> Avtomobil tavsifi</legend>
+          <div class="field">
+            <label class="field__label" for="description">Batafsil tavsif <span class="req">*</span></label>
+            <textarea class="field__input field__input--textarea" id="description" name="description" rows="5" placeholder="Avtomobil holati, qo'shimcha jihozlari, ta'mirlangan joylari haqida yozing..." required></textarea>
+            <span class="field__error" data-error-for="description"></span>
+          </div>
+        </fieldset>
+
+        <fieldset class="form-block">
+          <legend class="form-block__title"><i data-lucide="image-plus"></i> Avtomobil rasmlari</legend>
+          <div class="upload" id="uploadArea">
+            <input type="file" id="imagesInput" name="images" accept="image/*" multiple hidden />
+            <label for="imagesInput" class="upload__label">
+              <i data-lucide="upload-cloud"></i>
+              <strong>Rasmlarni yuklash uchun bosing</strong>
+              <span>yoki bu yerga sudrab tashlang (JPG, PNG · maks. 2MB · bir nechta)</span>
+            </label>
+          </div>
+          <span class="field__error" data-error-for="images"></span>
+          <div class="upload-preview" id="uploadPreview"></div>
+        </fieldset>
+
+        <div class="form-actions">
+          <a href="cars.html" class="btn btn--ghost">Bekor qilish</a>
+          <button type="submit" class="btn btn--primary btn--lg"><i data-lucide="check-circle"></i> E'lonni joylashtirish</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col footer__col--brand">
+        <a href="index.html" class="logo"><span class="logo__icon"><i data-lucide="car-front"></i></span><span class="logo__text">AVTO<span class="logo__accent">BOZOR</span></span></a>
+        <p class="footer__desc">O'zbekistondagi zamonaviy avtomobil savdo platformasi.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Telegram"><i data-lucide="send"></i></a>
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+          <a href="#" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__title">Sahifalar</h4>
+        <ul class="footer__links">
+          <li><a href="index.html">Bosh sahifa</a></li>
+          <li><a href="cars.html">Avtomobillar</a></li>
+          <li><a href="add-car.html">E'lon berish</a></li>
+          <li><a href="favorites.html">Saqlanganlar</a></li>
+          <li><a href="about.html">Biz haqimizda</a></li>
+          <li><a href="contact.html">Aloqa</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__title">Aloqa</h4>
+        <ul class="footer__links footer__links--contact">
+          <li><i data-lucide="phone"></i> +998 90 123 45 67</li>
+          <li><i data-lucide="mail"></i> info@avtobozor.uz</li>
+          <li><i data-lucide="map-pin"></i> Toshkent, O'zbekiston</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; <span id="year"></span> AVTOBOZOR. Barcha huquqlar himoyalangan.</p>
+        <p class="footer__note">Demo loyiha — ma'lumotlar faqat shu brauzerda saqlanadi.</p>
+      </div>
+    </div>
+  </footer>
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+  <script src="js/data.js"></script>
+  <script src="js/favorites.js"></script>
+  <script src="js/add-car.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
